@@ -8,8 +8,8 @@ Open `index.html` in a browser. Listings, locations, prices, and event dates are
 
 ## Included
 
-- Junkyard vector logo with a mountain, sunset, dark boxy pod with timber light, and cactus
-- Photo-led hero using the provided highland landscape
+- Photo-based Junkyard mark featuring the provided pod
+- Photo-led homepage hero using the supplied container image
 - Browse and filter pod stays and tours
 - Search sample listings by location
 - View pop-up cinema listings
@@ -17,6 +17,10 @@ Open `index.html` in a browser. Listings, locations, prices, and event dates are
 - Responsive layout for phone and desktop
 
 This is a visual prototype. It does not include user accounts, live availability, a database, payment processing, or a host dashboard.
+
+
+
+
 
 
 
